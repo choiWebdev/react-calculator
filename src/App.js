@@ -1,23 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
+import { useState } from 'react';
+import './App.scss';
+import Display from './Display';
+import NumberPad from './NumberPad';
 
 function App() {
+const [calc, setCalc] = useState('');
+
+const getButtonText = num => {
+  setCalc(prev =>
+    prev + num,
+  );
+};
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <header className="header sr-only"><h1>계산기</h1></header>
+      <Display calc={calc} />
+      <NumberPad getButtonText={getButtonText} />
     </div>
   );
 }

@@ -1,0 +1,26 @@
+.Button {
+  appearance: none;
+  border: none;
+  outline: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: calc(25% - (1.5rem / 4));
+  aspect-ratio: 1;
+  font-family: inherit;
+  font-size: 1.5rem;
+  background-color: #fff;
+  border-radius: 2.5rem;
+  box-shadow: 0.25rem 0.25rem 0.625rem rgba(0, 0, 0, 0.05);
+  &.wide {
+    width: calc(50% - 0.5rem);
+    aspect-ratio: unset;
+  }
+  &.operator {
+    color: #fff;
+    background-color: var(--main-color);
+  }
+  &:active {
+    box-shadow: none;
+  }
+}

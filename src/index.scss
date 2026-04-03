@@ -1,0 +1,10 @@
+* {margin: 0; padding: 0; box-sizing: border-box;}
+html {min-width: 20rem; overflow-x: hidden;}
+body {font-family: 'Pretendard GOV', sans-serif; line-height: 1.5;}
+#root {display: flex; justify-content: center; align-items: center; width: 100%; min-height: 100vh;}
+.sr-only {width: 1px; height: 1px; position: absolute; top: 0; left: 0; opacity: 0; overflow: hidden;}
+.uppercase {text-transform: uppercase;}
+:root {
+  --main-color: #14e17a;
+  --sub-color: #39d386;
+}
